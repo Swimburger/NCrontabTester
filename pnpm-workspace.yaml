@@ -2,3 +2,6 @@ allowBuilds:
   esbuild: true
   fsevents: true
   workerd: true
+
+overrides:
+  ws: 8.23.1
