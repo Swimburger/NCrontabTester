@@ -14,8 +14,8 @@
     "test:e2e": "playwright test"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.2",
-    "cf": "1.0.0-rc.6",
-    "wrangler": "4.171.0"
+    "@playwright/test": "1.66.0",
+    "cf": "1.1.0",
+    "wrangler": "4.173.1"
   }
 }
